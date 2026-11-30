@@ -20,9 +20,9 @@
     {"gif": "https://files.mors.technology/MIST_OF_CLARIFICATION/230g-93c-53a-67i-88e276bb.mp4", "categories": ["SUM", "SUM4"], "metrics": {"area": 53, "cycles": 93, "cost": 230}, "color": 0, "shape": "GwCkQhJfPUJVLC5CKx7JQWxp70FQ1NpBqVzrQZ1s5UHXxIdCN25XQp5Hk0J4NlVCjHObQslUTEI="},
     {"gif": "https://files.mors.technology/MIST_OF_CLARIFICATION/235g-109c-41a-69i-67ef2dc5.mp4", "categories": [], "metrics": {"area": 41, "cycles": 109, "cost": 235}, "color": 2, "shape": "18SHQjduV0KpXOtBnWzlQQxrtEEjISJC7De0QamPIkLlSZVBoZyTQg=="},
     {"gif": "https://files.mors.technology/MIST_OF_CLARIFICATION/340g-100c-35a-81i-2255dad7.mp4", "categories": ["BC", "BR"], "metrics": {"area": 35, "cycles": 100, "cost": 340}, "color": 1, "shape": "KoyGQk6jdEKeR5NCeDZVQtfEh0I3bldC5UmVQaGck0IMiERBCtG5Qg=="},
-    {"gif": "https://files.mors.technology/MIST_OF_CLARIFICATION/430g-72c-61a-102i-636574bf.mp4", "categories": ["RG", "ORG", "ORX"], "metrics": {"area": 61, "cycles": 72, "cost": 430}, "color": 1, "shape": "GwCkQhJfPUKMc5tCyVRMQm0jo0K0dEpCxGCoQl+VREI3JqhCfSlCQg=="},
+    {"gif": "https://files.mors.technology/MIST_OF_CLARIFICATION/430g-72c-61a-102i-636574bf.mp4", "categories": ["RG"], "metrics": {"area": 61, "cycles": 72, "cost": 430}, "color": 1, "shape": "GwCkQhJfPUKMc5tCyVRMQm0jo0K0dEpCxGCoQl+VREI3JqhCfSlCQg=="},
     {"gif": "https://files.mors.technology/MIST_OF_CLARIFICATION/510g-72c-48a-102i-0714d21a.mp4", "categories": ["RA", "FRA"], "metrics": {"area": 48, "cycles": 72, "cost": 510}, "color": 2, "shape": "RymcQjauW0JtI6NCtHRKQoxzm0LJVExCnkeTQng2VUIqjIZCTqN0Qg=="},
     {"gif": "https://files.mors.technology/MIST_OF_CLARIFICATION/590g-63c-111a-88i-52c89ec2.mp4", "categories": ["CG"], "metrics": {"area": 111, "cycles": 63, "cost": 590}, "color": 2, "shape": "NyaoQn0pQkLEYKhCX5VEQoA0rUIBAEhCgDStQgAASEI="},
-    {"gif": "https://files.mors.technology/MIST_OF_CLARIFICATION/640g-63c-59a-91i-df9c1513.mp4", "categories": ["CA", "CX", "OCX"], "metrics": {"area": 59, "cycles": 63, "cost": 640}, "color": 0, "shape": "RymcQjauW0KANK1CAQBIQsRgqEJflURCbSOjQrR0SkI="}
+    {"gif": "https://files.mors.technology/MIST_OF_CLARIFICATION/640g-63c-59a-91i-df9c1513.mp4", "categories": ["CA", "CX"], "metrics": {"area": 59, "cycles": 63, "cost": 640}, "color": 0, "shape": "RymcQjauW0KANK1CAQBIQsRgqEJflURCbSOjQrR0SkI="}
   ]
 }

@@ -11,7 +11,7 @@
   ],
   "include_overlap": false,
   "solutions": [
-    {"gif": "https://files.mors.technology/MARLSTONE/70g-910c-94a-152i-d1b2f85a.mp4", "categories": ["GC"], "metrics": {"area": 94, "cycles": 910, "cost": 70}, "color": 0, "shape": "gDQtNgAAyDXmMPVAn+EvQfk2A0GDg5dA"},
+    {"gif": "https://files.mors.technology/MARLSTONE/70g-910c-94a-152i-d1b2f85a.mp4", "categories": ["GC", "FGR"], "metrics": {"area": 94, "cycles": 910, "cost": 70}, "color": 0, "shape": "gDQtNgAAyDXmMPVAn+EvQfk2A0GDg5dA"},
     {"gif": "https://files.mors.technology/MARLSTONE/70g-972c-87a-82i-0bfd0d3a.mp4", "categories": ["GA", "GI", "GX"], "metrics": {"area": 87, "cycles": 972, "cost": 70}, "color": 1, "shape": "etq2PW6IhkESrhBBKRqiQeYw9UCf4S9BgDQtNgAAyDUAAAAAAAAAAAAAAADca4RB"},
     {"gif": "https://files.mors.technology/MARLSTONE/80g-680c-94a-158i-T-d3b85847.mp4", "categories": ["TG"], "metrics": {"area": 94, "cycles": 680, "cost": 80}, "color": 2, "shape": "BJeMQdhWIkH5NgNBg4OXQOYw9UCf4S9BEq4QQSkaokF6viZBMd2qQQ=="},
     {"gif": "https://files.mors.technology/MARLSTONE/130g-973c-27a-163i-f82f2382.mp4", "categories": [], "metrics": {"area": 27, "cycles": 973, "cost": 130}, "color": 0, "shape": "Eq4QQSkaokF62rY9boiGQd9/Bz+KY8dCe9c4QQKpukKcalNB5O+uQj/DkUEC11pCqxkuQfT7s0F6viZBMd2qQQ=="},
@@ -26,6 +26,6 @@
     {"gif": "https://files.mors.technology/MARLSTONE/480g-29c-76a-555i-38ec2f0c.mp4", "categories": [], "metrics": {"area": 76, "cycles": 29, "cost": 480}, "color": 1, "shape": "n9+sQvIiSEIFzqxCKeVHQn17okIAMUVCkwmWQnLAYkIJ2qxCd2hIQg=="},
     {"gif": "https://files.mors.technology/MARLSTONE/610g-28c-128a-438i-631d5583.mp4", "categories": [], "metrics": {"area": 128, "cycles": 28, "cost": 610}, "color": 0, "shape": "n9+sQvIiSEKd/qxCMRZIQrj8rEKXv0dCWc6sQguKR0IFzqxCKeVHQg=="},
     {"gif": "https://files.mors.technology/MARLSTONE/725g-28c-117a-148i-7a61d378.mp4", "categories": [], "metrics": {"area": 117, "cycles": 28, "cost": 725}, "color": 2, "shape": "VAOtQsk4SEKd/qxCMRZIQp/frELyIkhCCdqsQndoSEI="},
-    {"gif": "https://files.mors.technology/MARLSTONE/1270g-26c-268a-514i-3fe49877.mp4", "categories": ["CG", "CA", "CI", "CX"], "metrics": {"area": 268, "cycles": 26, "cost": 1270}, "color": 1, "shape": "gDStQgAASEK4/KxCl79HQp3+rEIxFkhCVAOtQsk4SEI="}
+    {"gif": "https://files.mors.technology/MARLSTONE/1270g-26c-268a-514i-3fe49877.mp4", "categories": ["CG", "CA", "CX"], "metrics": {"area": 268, "cycles": 26, "cost": 1270}, "color": 1, "shape": "gDStQgAASEK4/KxCl79HQp3+rEIxFkhCVAOtQsk4SEI="}
   ]
 }

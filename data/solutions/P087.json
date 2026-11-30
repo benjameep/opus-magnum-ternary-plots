@@ -11,7 +11,7 @@
   ],
   "include_overlap": false,
   "solutions": [
-    {"gif": "https://files.mors.technology/Blood-Stanching-Powder-40g-904c-128a-151i-13h-11.5w-151r-T-22596d.gif", "categories": ["GC", "OGC", "TG"], "metrics": {"area": 128, "cycles": 904, "cost": 40}, "color": 2, "shape": "OAmjQf1BPEEAAAAAAAAAAAAAAAAAAEg26YqeQQK3QkE="},
+    {"gif": "https://files.mors.technology/Blood-Stanching-Powder-40g-904c-128a-151i-13h-11.5w-151r-T-22596d.gif", "categories": ["GC", "OGC", "TG", "FGR"], "metrics": {"area": 128, "cycles": 904, "cost": 40}, "color": 2, "shape": "OAmjQf1BPEEAAAAAAAAAAAAAAAAAAEg26YqeQQK3QkE="},
     {"gif": "https://files.mors.technology/BLOOD_STANCHING_POWDER/40g-935c-71a-156i-T-942636d4.mp4", "categories": ["GA", "GX"], "metrics": {"area": 71, "cycles": 935, "cost": 40}, "color": 1, "shape": "oxjlPvEMKUEanIVBcuXEQeAmoEFcsMNBmGypQVWGnUHpip5BArdCQQAAAAAAAEg2AAAAAMpBG0E="},
     {"gif": "https://files.mors.technology/BLOOD_STANCHING_POWDER/65g-1630c-42a-272i-6802fafc.mp4", "categories": [], "metrics": {"area": 42, "cycles": 1630, "cost": 65}, "color": 0, "shape": "AAAAAMpBG0EAAAAAJ7RXQaMY5T7xDClB"},
     {"gif": "https://files.mors.technology/Blood-Stanching-Powder-70g-1155c-38a-193i-6h-6.5w-193r-f138c5.mp4", "categories": [], "metrics": {"area": 38, "cycles": 1155, "cost": 70}, "color": 3, "shape": "GpyFQXLlxEGjGOU+8QwpQQAAAAAntFdBAAAAAKXAtkLLTWxAv6qmQg=="},
@@ -32,6 +32,6 @@
     {"gif": "https://files.mors.technology/Blood-Stanching-Powder-540g-74c-85a-131i-11h-10w-12r-b1d69a.gif", "categories": [], "metrics": {"area": 85, "cycles": 74, "cost": 540}, "color": 2, "shape": "fjStQgAASEL0j5dCL75KQsZilULMv1FCQiWcQpVrUEJ9NK1CAgBIQg=="},
     {"gif": "https://files.mors.technology/Blood-Stanching-Powder-580g-74c-83a-133i-10h-10w-12r-3cd812.gif", "categories": ["CA"], "metrics": {"area": 83, "cycles": 74, "cost": 580}, "color": 0, "shape": "IjCnQqnyTkKANK1CAQBIQn80rUIAAEhCfjStQgAASEJ9NK1CAQBIQkIlnEKVa1BCIB6mQsBGT0I="},
     {"gif": "https://files.mors.technology/BLOOD_STANCHING_POWDER/695g-81c-72a-134i-349195b2.mp4", "categories": [], "metrics": {"area": 72, "cycles": 81, "cost": 695}, "color": 1, "shape": "nAiHQiUmZkIgHqZCwEZPQkIlnEKVa1BCxmKVQsy/UUI="},
-    {"gif": "https://files.mors.technology/BLOOD_STANCHING_POWDER/770g-82c-70a-544i-3739aab7.mp4", "categories": ["RA"], "metrics": {"area": 70, "cycles": 82, "cost": 770}, "color": 3, "shape": "H+xXQiiriUIiMKdCqfJOQiAepkLARk9CnAiHQiUmZkJbbYBCvMFuQg=="}
+    {"gif": "https://files.mors.technology/BLOOD_STANCHING_POWDER/770g-82c-70a-544i-3739aab7.mp4", "categories": ["RA", "FRA"], "metrics": {"area": 70, "cycles": 82, "cost": 770}, "color": 3, "shape": "H+xXQiiriUIiMKdCqfJOQiAepkLARk9CnAiHQiUmZkJbbYBCvMFuQg=="}
   ]
 }
