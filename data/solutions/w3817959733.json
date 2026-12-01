@@ -21,6 +21,6 @@
     {"gif": "https://solution.media.missing", "categories": [], "metrics": {"area": 44, "cycles": 87, "cost": 155}, "color": 2, "shape": "f9OMQi36XUJ3UFxCGAliQtLEXkIzsYdCxWWIQm+AckI="},
     {"gif": "https://files.mors.technology/EYEDROPS_OF_IRRITATION/245g-146c-36a-66i-7867c441.mp4", "categories": [], "metrics": {"area": 36, "cycles": 146, "cost": 245}, "color": 1, "shape": "/VLlQJi5v0I94WBBTMW3Qms56kByyLtC"},
     {"gif": "https://files.mors.technology/EYEDROPS_OF_IRRITATION/450g-40c-73a-294i-2df31d3b.mp4", "categories": [], "metrics": {"area": 73, "cycles": 40, "cost": 450}, "color": 0, "shape": "xWWIQm+AckIR+KxCyUVIQtjprELLqUdCPWGZQpgbMUJ/04xCLfpdQg=="},
-    {"gif": "https://files.mors.technology/EYEDROPS_OF_IRRITATION/995g-39c-195a-513i-7bc2a70a.mp4", "categories": ["CG", "CA", "CX", "OCX", "RG", "RA", "RI", "FRA"], "metrics": {"area": 195, "cycles": 39, "cost": 995}, "color": 1, "shape": "2OmsQsupR0IR+KxCyUVIQoA0rUIAAEhC"}
+    {"gif": "https://files.mors.technology/EYEDROPS_OF_IRRITATION/995g-39c-195a-513i-7bc2a70a.mp4", "categories": ["CG", "CA", "CX", "OCX"], "metrics": {"area": 195, "cycles": 39, "cost": 995}, "color": 1, "shape": "2OmsQsupR0IR+KxCyUVIQoA0rUIAAEhC"}
   ]
 }
