@@ -20,6 +20,6 @@
     {"gif": "https://files.mors.technology/PRISMATIC_CATALYST/260g-212c-88a-146i-382a1a87.mp4", "categories": ["SUM"], "metrics": {"area": 88, "cycles": 212, "cost": 260}, "color": 0, "shape": "9XHJQY9bL0L1i+5BmZGlQoT6T0I29otCSIh3Qj1EG0Lrx3BC0wMLQqG+KEJ72cJB3swKQl+3vkE="},
     {"gif": "https://solution.media.missing", "categories": [], "metrics": {"area": 168, "cycles": 136, "cost": 380}, "color": 1, "shape": "68dwQtMDC0JIiHdCPUQbQrk/mkIK1jVCAaObQr22M0I="},
     {"gif": "https://solution.media.missing", "categories": [], "metrics": {"area": 116, "cycles": 135, "cost": 400}, "color": 2, "shape": "ljWAQuX0e0K5P5pCCtY1QkiId0I9RBtChPpPQjb2i0I="},
-    {"gif": "https://files.mors.technology/PRISMATIC_CATALYST/920g-48c-176a-3648i-c0e64924.mp4", "categories": ["CG", "CA", "CX", "OCX", "RG", "RA", "FRA"], "metrics": {"area": 176, "cycles": 48, "cost": 920}, "color": 0, "shape": "gDStQgAASEIBo5tCvbYzQrk/mkIK1jVCljWAQuX0e0I="}
+    {"gif": "https://files.mors.technology/PRISMATIC_CATALYST/920g-48c-176a-3648i-c0e64924.mp4", "categories": ["CG", "CA", "CX", "RG", "RA", "FRA"], "metrics": {"area": 176, "cycles": 48, "cost": 920}, "color": 0, "shape": "gDStQgAASEIBo5tCvbYzQrk/mkIK1jVCljWAQuX0e0I="}
   ]
 }
