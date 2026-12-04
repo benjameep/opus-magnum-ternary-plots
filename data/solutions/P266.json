@@ -11,7 +11,7 @@
   ],
   "include_overlap": false,
   "solutions": [
-    {"gif": "https://files.mors.technology/MIRACULOUS_DENTIFRICE/150g-2191c-883a-372i-5e34fb38.mp4", "categories": ["GC", "GI", "OGC"], "metrics": {"area": 883, "cycles": 2191, "cost": 150}, "color": 2, "shape": "AfuIQeMrHkEAAAAAAAAAAAAAAAAAAEg27wYmQd63G0EdQTZBsiQgQQ=="},
+    {"gif": "https://files.mors.technology/MIRACULOUS_DENTIFRICE/150g-2191c-883a-372i-5e34fb38.mp4", "categories": ["GC", "GI"], "metrics": {"area": 883, "cycles": 2191, "cost": 150}, "color": 2, "shape": "AfuIQeMrHkEAAAAAAAAAAAAAAAAAAEg27wYmQd63G0EdQTZBsiQgQQ=="},
     {"gif": "https://files.mors.technology/MIRACULOUS_DENTIFRICE/150g-2917c-105a-500i-ac2efd8f.mp4", "categories": ["GA", "GX"], "metrics": {"area": 105, "cycles": 2917, "cost": 150}, "color": 1, "shape": "5biaQPM6k0IFwipBsAwjQe8GJkHetxtBAAAAAAAASDYAAAAAMGOIQg=="},
     {"gif": "https://www.youtube.com/watch?v=R9YO35xiFNM", "categories": ["AG", "AC", "AX", "AI", "OAC"], "metrics": {"area": 99, "cycles": 2982, "cost": 170}, "color": 2, "shape": "AAAAADBjiEIAAAAAAADIQrgVRkAWbcRCjUeDQLnHqULluJpA8zqTQg=="},
     {"gif": "https://files.mors.technology/MIRACULOUS_DENTIFRICE/190g-1974c-536a-364i-T-bbd4fed6.mp4", "categories": [], "metrics": {"area": 536, "cycles": 1974, "cost": 190}, "color": 3, "shape": "BcIqQbAMI0EdQTZBsiQgQe8GJkHetxtB"},
