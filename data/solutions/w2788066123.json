@@ -11,7 +11,7 @@
   ],
   "include_overlap": false,
   "solutions": [
-    {"gif": "https://i.imgur.com/UyMvQfD.gif", "categories": ["GC", "OGC"], "metrics": {"area": 63, "cycles": 994, "cost": 40}, "color": 0, "shape": "FqYXQuIbr0EAAAAAAAAAAAAAAAAAAEg2SRIIQjyMwEE="},
+    {"gif": "https://i.imgur.com/UyMvQfD.gif", "categories": ["GC", "FGR"], "metrics": {"area": 63, "cycles": 994, "cost": 40}, "color": 0, "shape": "FqYXQuIbr0EAAAAAAAAAAAAAAAAAAEg2SRIIQjyMwEE="},
     {"gif": "https://i.imgur.com/3h4KAO5.gif", "categories": [], "metrics": {"area": 51, "cycles": 1053, "cost": 40}, "color": 3, "shape": "a1YQOAAAyDdAWgRCWnjKQUkSCEI8jMBB"},
     {"gif": "https://i.imgur.com/NDo2Ajg.gif", "categories": ["GA", "GX"], "metrics": {"area": 39, "cycles": 1138, "cost": 40}, "color": 2, "shape": "/qXnQWLGMUJAWgRCWnjKQWtWEDgAAMg3AAAAAAAASDYAAAAAuG1dQjcZH0BDNW5CUQV+QW22aEI="},
     {"gif": "https://files.mors.technology/FLAKE_SALT/55g-1582c-36a-264i-a24ff572.mp4", "categories": ["BG"], "metrics": {"area": 36, "cycles": 1582, "cost": 55}, "color": 0, "shape": "AAAAALhtXUIAAAAA5hGCQjcZH0BDNW5C"},
@@ -25,7 +25,7 @@
     {"gif": "https://files.mors.technology/FLAKE_SALT/125g-351c-35a-134i-da163309.mp4", "categories": [], "metrics": {"area": 35, "cycles": 351, "cost": 125}, "color": 0, "shape": "F842QhEchkLqOStCoXaCQnT16UFYfphClZT2QZeQnULcJzZCzU2JQg=="},
     {"gif": "https://files.mors.technology/Flake-Salt-125g-600c-32a-1014i-6h-6w-100.17r-a51cde.mp4", "categories": [], "metrics": {"area": 32, "cycles": 600, "cost": 125}, "color": 3, "shape": "q/BmNv//x0IGfbxBJJyOQq6CZEEsAJJC"},
     {"gif": "https://files.mors.technology/FLAKE_SALT/130g-570c-32a-163i-eb5586e5.mp4", "categories": ["AC", "AX", "WC", "OAC", "WR"], "metrics": {"area": 32, "cycles": 570, "cost": 130}, "color": 1, "shape": "gDQtNgAAyEIWMPFBAzClQpWU9kGXkJ1CdPXpQVh+mELFw8JBIByOQgZ9vEEknI5Cq/BmNv//x0I="},
-    {"gif": "https://files.mors.technology/FLAKE_SALT/140g-230c-38a-108i-26991a05.mp4", "categories": ["CA", "RA"], "metrics": {"area": 38, "cycles": 230, "cost": 140}, "color": 3, "shape": "+LBIQsAQjkKANK1CAQBIQn80rUIAAEhCF842QhEchkLcJzZCzU2JQg=="},
+    {"gif": "https://files.mors.technology/FLAKE_SALT/140g-230c-38a-108i-26991a05.mp4", "categories": ["CA", "RA", "FRA"], "metrics": {"area": 38, "cycles": 230, "cost": 140}, "color": 3, "shape": "+LBIQsAQjkKANK1CAQBIQn80rUIAAEhCF842QhEchkLcJzZCzU2JQg=="},
     {"gif": "https://files.mors.technology/FLAKE_SALT/150g-325c-35a-128i-3963e379.mp4", "categories": [], "metrics": {"area": 35, "cycles": 325, "cost": 150}, "color": 2, "shape": "FjDxQQMwpUL4sEhCwBCOQtwnNkLNTYlClZT2QZeQnUI="}
   ]
 }

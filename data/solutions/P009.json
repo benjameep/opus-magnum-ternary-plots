@@ -11,7 +11,7 @@
   ],
   "include_overlap": false,
   "solutions": [
-    {"gif": "https://files.mors.technology/Face-Powder-40g-82c-7a-14i-3h-3w-14r-T-b7d246.gif", "categories": ["GC", "GA", "GX", "AG", "BG", "TG"], "metrics": {"area": 7, "cycles": 82, "cost": 40}, "color": 0, "shape": "qvBmQVVVBUEAAAAAAAAAAAAAAAAAAMhCgDQtNgAAyEI="},
+    {"gif": "https://files.mors.technology/Face-Powder-40g-82c-7a-14i-3h-3w-14r-T-b7d246.gif", "categories": ["GC", "GA", "GX", "AG", "BG", "TG", "FGR"], "metrics": {"area": 7, "cycles": 82, "cost": 40}, "color": 0, "shape": "qvBmQVVVBUEAAAAAAAAAAAAAAAAAAMhCgDQtNgAAyEI="},
     {"gif": "https://files.mors.technology/Face-Powder-50g-54c-7a-9i-3h-3w-9r-T-310466.gif", "categories": ["AC", "AX", "BC", "BR"], "metrics": {"area": 7, "cycles": 54, "cost": 50}, "color": 2, "shape": "qvBmQVVVBUGANC02AADIQgoCH0FMhrxC8CxVQVqgrUI5tZNBsCWPQudlpEGd1D1B"},
     {"gif": "https://files.mors.technology/Face-Powder-60g-36c-9a-12i-3h-3w-6r-T-ed6405.gif", "categories": ["SUM", "SUM4"], "metrics": {"area": 9, "cycles": 36, "cost": 60}, "color": 1, "shape": "52WkQZ3UPUE5tZNBsCWPQsWR4UGgL5BCfXEcQkopdUK1ow5CtbSkQQ=="},
     {"gif": "https://files.mors.technology/Face-Powder-70g-28c-12a-8i-4h-4w-4r-T-79454c.gif", "categories": ["RG"], "metrics": {"area": 12, "cycles": 28, "cost": 70}, "color": 2, "shape": "taMOQrW0pEF9cRxCSil1Qr7bUkJEFmJCJiCKQpjfPUI+9pJCbbIpQg=="},
@@ -21,7 +21,7 @@
     {"gif": "https://files.mors.technology/FACE_POWDER/90g-26c-13a-12i-T-6f2529c7.mp4", "categories": ["CG", "TC"], "metrics": {"area": 13, "cycles": 26, "cost": 90}, "color": 0, "shape": "PvaSQm2yKUImIIpCmN89QoA0rUIBAEhCgDStQgAASEI="},
     {"gif": "https://files.mors.technology/Face-Powder-95g-26c-11a-22i-4h-3.5w-4r-282b67.gif", "categories": ["CX"], "metrics": {"area": 11, "cycles": 26, "cost": 95}, "color": 3, "shape": "gbllQthQdkJ/NK1CAABIQiYgikKY3z1CvttSQkQWYkI="},
     {"gif": "https://files.mors.technology/Face-Powder-95g-27c-10a-24i-4h-4w-4r-f14f98.gif", "categories": [], "metrics": {"area": 10, "cycles": 27, "cost": 95}, "color": 0, "shape": "gbllQthQdkK+21JCRBZiQn1xHEJKKXVCe3EcQkwpdUI5LwdC1I2PQuwsVULv8X5C"},
-    {"gif": "https://files.mors.technology/Face-Powder-120g-27c-9a-22i-2h-3.5w-4r-T-3fbd44.gif", "categories": ["RA"], "metrics": {"area": 9, "cycles": 27, "cost": 120}, "color": 3, "shape": "X2ypQdYtq0LsLFVC7/F+QjkvB0LUjY9CjdrrQYfClkI="},
+    {"gif": "https://files.mors.technology/Face-Powder-120g-27c-9a-22i-2h-3.5w-4r-T-3fbd44.gif", "categories": ["RA", "FRA"], "metrics": {"area": 9, "cycles": 27, "cost": 120}, "color": 3, "shape": "X2ypQdYtq0LsLFVC7/F+QjkvB0LUjY9CjdrrQYfClkI="},
     {"gif": "https://files.mors.technology/FACE_POWDER/140g-26c-9a-52i-T-39684a86.mp4", "categories": [], "metrics": {"area": 9, "cycles": 26, "cost": 140}, "color": 1, "shape": "+BKDQcEUtUKANK1CAQBIQn80rUIAAEhCgbllQthQdkLsLFVC7/F+Ql9sqUHWLatC"}
   ]
 }

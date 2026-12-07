@@ -11,7 +11,7 @@
   ],
   "include_overlap": false,
   "solutions": [
-    {"gif": "https://files.mors.technology/General-Anaesthetic-70g-934c-75a-156i-10h-8.5w-156r-ba5abd.mp4", "categories": ["GC"], "metrics": {"area": 75, "cycles": 934, "cost": 70}, "color": 3, "shape": "qeIHQS3onEAAAAAAAAAAAAAAAAAAAEg2q/BmNgAAljedOz9AyT0bQSkE5kBWh2RB"},
+    {"gif": "https://files.mors.technology/General-Anaesthetic-70g-934c-75a-156i-10h-8.5w-156r-ba5abd.mp4", "categories": ["GC", "FGR"], "metrics": {"area": 75, "cycles": 934, "cost": 70}, "color": 3, "shape": "qeIHQS3onEAAAAAAAAAAAAAAAAAAAEg2q/BmNgAAljedOz9AyT0bQSkE5kBWh2RB"},
     {"gif": "https://files.mors.technology/General-Anaesthetic-70g-1227c-42a-205i-7h-7w-205r-5b5cc0.mp4", "categories": ["GX"], "metrics": {"area": 42, "cycles": 1227, "cost": 70}, "color": 2, "shape": "nTs/QMk9G0Gr8GY2AACWN6vwZjYAAK84Kjh4P2mIe0EKQcg/fcBtQQ=="},
     {"gif": "https://files.mors.technology/General-Anaesthetic-70g-1383c-39a-231i-7h-6.5w-231r-a97311.mp4", "categories": [], "metrics": {"area": 39, "cycles": 1383, "cost": 70}, "color": 1, "shape": "Kjh4P2mIe0Gr8GY2AACvOLCCBT5GB2NByGInP61JikE="},
     {"gif": "https://files.mors.technology/GENERAL_ANAESTHETIC/70g-1743c-38a-291i-c13a0275.mp4", "categories": ["GA"], "metrics": {"area": 38, "cycles": 1743, "cost": 70}, "color": 0, "shape": "AAAAAAAASDYAAAAAhQlrQbCCBT5GB2NBq/BmNgAAljc="},
@@ -26,7 +26,7 @@
     {"gif": "https://files.mors.technology/General-Anaesthetic-280g-103c-68a-107i-9h-7.5w-16r-cc0b4d.gif", "categories": [], "metrics": {"area": 68, "cycles": 103, "cost": 280}, "color": 4, "shape": "Q8djQv0+hkK7P3NCs8eBQqKbhEJ3tjdCIpyFQp4dJkIHdYVCGvQlQg=="},
     {"gif": "https://files.mors.technology/General-Anaesthetic-590g-47c-127a-96i-14h-12.5w-6r-T-a2af83.gif", "categories": ["RG"], "metrics": {"area": 127, "cycles": 47, "cost": 590}, "color": 3, "shape": "Q+qFQsChGkKUyIVCnQolQnCqm0JJazVCRzybQhDhM0Lb0ZlCoZ0xQg=="},
     {"gif": "https://files.mors.technology/GENERAL_ANAESTHETIC/610g-46c-111a-97i-T-dbc5a765.mp4", "categories": [], "metrics": {"area": 111, "cycles": 46, "cost": 610}, "color": 1, "shape": "wJ+iQkTBQ0JwqptCSWs1QpTIhUKdCiVCIpyFQp4dJkKim4RCd7Y3Qg=="},
-    {"gif": "https://files.mors.technology/GENERAL_ANAESTHETIC/635g-46c-103a-202i-e0892a04.mp4", "categories": ["RA"], "metrics": {"area": 103, "cycles": 46, "cost": 635}, "color": 3, "shape": "uz9zQrPHgUKBiKZCOLRPQlMUpUJ3y0dCwJ+iQkTBQ0Kim4RCd7Y3Qg=="},
+    {"gif": "https://files.mors.technology/GENERAL_ANAESTHETIC/635g-46c-103a-202i-e0892a04.mp4", "categories": ["RA", "FRA"], "metrics": {"area": 103, "cycles": 46, "cost": 635}, "color": 3, "shape": "uz9zQrPHgUKBiKZCOLRPQlMUpUJ3y0dCwJ+iQkTBQ0Kim4RCd7Y3Qg=="},
     {"gif": "https://files.mors.technology/General-Anaesthetic-670g-41c-212a-86i-18h-16.5w-6r-T-bcd5a4.gif", "categories": [], "metrics": {"area": 212, "cycles": 41, "cost": 670}, "color": 1, "shape": "29GZQqGdMUJHPJtCEOEzQtzHn0K1fzhC"},
     {"gif": "https://files.mors.technology/GENERAL_ANAESTHETIC/690g-40c-159a-93i-9901f263.mp4", "categories": [], "metrics": {"area": 159, "cycles": 40, "cost": 690}, "color": 0, "shape": "pGCsQl0LR0Lcx59CtX84Qkc8m0IQ4TNCcKqbQklrNULAn6JCRMFDQlMUpUJ3y0dCTCWsQib5R0ItMKxC3tlHQkVXrELoYkdCYmCsQsMkR0I="},
     {"gif": "https://files.mors.technology/GENERAL_ANAESTHETIC/795g-40c-142a-222i-e634f541.mp4", "categories": [], "metrics": {"area": 142, "cycles": 40, "cost": 795}, "color": 2, "shape": "TCWsQib5R0JTFKVCd8tHQoGIpkI4tE9CIcOrQoSqSUIPJKxC4L5IQg=="},
