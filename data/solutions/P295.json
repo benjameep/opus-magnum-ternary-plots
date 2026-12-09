@@ -11,7 +11,7 @@
   ],
   "include_overlap": false,
   "solutions": [
-    {"gif": "https://files.mors.technology/SHIMMERING_CHAIN/135g-1658c-607a-1663i-a3e27dfb.mp4", "categories": ["GC", "GA", "GX", "OGC"], "metrics": {"area": 607, "cycles": 1658, "cost": 135}, "color": 0, "shape": "ALcTQQGRqkAAAAAAAAAAAAAAAAA3q4E/h/NcPzOt+z9G1sVAemzNQMa01kCX3MpA"},
+    {"gif": "https://files.mors.technology/SHIMMERING_CHAIN/135g-1658c-607a-1663i-a3e27dfb.mp4", "categories": ["GC", "GA", "GX"], "metrics": {"area": 607, "cycles": 1658, "cost": 135}, "color": 0, "shape": "ALcTQQGRqkAAAAAAAAAAAAAAAAA3q4E/h/NcPzOt+z9G1sVAemzNQMa01kCX3MpA"},
     {"gif": "https://files.mors.technology/SHIMMERING_CHAIN/155g-2480c-102a-453i-f3a770b0.mp4", "categories": [], "metrics": {"area": 102, "cycles": 2480, "cost": 155}, "color": 1, "shape": "AAAAADergT8AAAAAh3peQYfzXD8zrfs/"},
     {"gif": "https://files.mors.technology/SHIMMERING_CHAIN/160g-2084c-94a-366i-9ce0764e.mp4", "categories": ["AG", "AC", "AX", "AI"], "metrics": {"area": 94, "cycles": 2084, "cost": 160}, "color": 2, "shape": "RtbFQHpszUCH81w/M637PwAAAACHel5BAAAAAAAAyELLdzRAdb7EQru8w0D5vzBB"},
     {"gif": "https://files.mors.technology/SHIMMERING_CHAIN/285g-643c-119a-298i-c0ce726f.mp4", "categories": ["WC", "WR"], "metrics": {"area": 119, "cycles": 643, "cost": 285}, "color": 3, "shape": "u7zDQPm/MEHGtNZAl9zKQEbWxUB6bM1A"},
