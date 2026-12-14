@@ -11,7 +11,7 @@
   ],
   "include_overlap": false,
   "solutions": [
-    {"gif": "https://files.mors.technology/Hair-Product-30g-159c-14a-27i-4h-4w-27r-T-1d0f8f.gif", "categories": ["GC", "BG", "TG"], "metrics": {"area": 14, "cycles": 159, "cost": 30}, "color": 0, "shape": "8rHTQcdxdEEAAAAAAAAAAAAAAAAAAEg2ly+fQT9erUGzlclBDtaOQQ=="},
+    {"gif": "https://files.mors.technology/Hair-Product-30g-159c-14a-27i-4h-4w-27r-T-1d0f8f.gif", "categories": ["GC", "BG", "TG", "FGR"], "metrics": {"area": 14, "cycles": 159, "cost": 30}, "color": 0, "shape": "8rHTQcdxdEEAAAAAAAAAAAAAAAAAAEg2ly+fQT9erUGzlclBDtaOQQ=="},
     {"gif": "https://files.mors.technology/HAIR_PRODUCT/30g-172c-12a-29i-T-691ef427.mp4", "categories": [], "metrics": {"area": 12, "cycles": 172, "cost": 30}, "color": 2, "shape": "q/BmNwAAljfzco5BfmTCQaNrmEEBALhBly+fQT9erUE="},
     {"gif": "https://files.mors.technology/Hair-Product-30g-182c-11a-31i-4h-3.5w-31r-T-cb6b16.gif", "categories": ["GA", "GX"], "metrics": {"area": 11, "cycles": 182, "cost": 30}, "color": 1, "shape": "AAAAAAAASDYAAAAAAAAQQuNdgkHZ09VB83KOQX5kwkGr8GY3AACWNw=="},
     {"gif": "https://files.mors.technology/Hair-Product-40g-153c-9a-26i-3h-3w-26r-84d345.gif", "categories": ["WG"], "metrics": {"area": 9, "cycles": 153, "cost": 40}, "color": 2, "shape": "412CQdnT1UEAAAAAAAAQQgAAAADEw1NCLrsoQQRVUkI="},
@@ -24,6 +24,6 @@
     {"gif": "https://files.mors.technology/HAIR_PRODUCT/80g-50c-14a-22i-T-d30d1b89.mp4", "categories": ["CG", "CX", "BC", "TC", "RG", "BR"], "metrics": {"area": 14, "cycles": 50, "cost": 80}, "color": 2, "shape": "gDStQgAASELC7IRCBn0ZQoqAdkK3bStCjymRQp/nSUKANK1CAQBIQg=="},
     {"gif": "https://files.mors.technology/HAIR_PRODUCT/80g-56c-10a-23i-T-cdc35d74.mp4", "categories": [], "metrics": {"area": 10, "cycles": 56, "cost": 80}, "color": 1, "shape": "jymRQp/nSUKKgHZCt20rQn9A4UGDyJNCHIq2QRenrUJ+K4FC8th6QvazkEKBqFRC"},
     {"gif": "https://files.mors.technology/Hair-Product-100g-50c-12a-19i-4h-3.5w-8r-T-17f491.gif", "categories": ["CA"], "metrics": {"area": 12, "cycles": 50, "cost": 100}, "color": 0, "shape": "QiaiQhbEVEKANK1CAQBIQo8pkUKf50lC9rOQQoGoVEI="},
-    {"gif": "https://files.mors.technology/Hair-Product-110g-51c-11a-22i-4h-3w-8r-89a660.gif", "categories": ["RA", "WR"], "metrics": {"area": 11, "cycles": 51, "cost": 110}, "color": 2, "shape": "fiuBQvLYekJCJqJCFsRUQvazkEKBqFRC"}
+    {"gif": "https://files.mors.technology/Hair-Product-110g-51c-11a-22i-4h-3w-8r-89a660.gif", "categories": ["RA", "WR", "FRA"], "metrics": {"area": 11, "cycles": 51, "cost": 110}, "color": 2, "shape": "fiuBQvLYekJCJqJCFsRUQvazkEKBqFRC"}
   ]
 }
