@@ -12,7 +12,7 @@
   "include_overlap": false,
   "solutions": [
     {"gif": "https://files.mors.technology/IGNITION_CORD/50g-332c-931a-332i-T-e103a70c.mp4", "categories": ["GC", "GX", "OGC", "TG"], "metrics": {"area": 931, "cycles": 332, "cost": 50}, "color": 0, "shape": "KSKzP3HYTj+ANC02AADINavw5jUAAEg2A/QjP/oekT9doSc/Ql6RP5gbNT+tFpE/"},
-    {"gif": "https://files.mors.technology/IGNITION_CORD/50g-391c-838a-61i-T-8ba6878b.mp4", "categories": ["GI"], "metrics": {"area": 838, "cycles": 391, "cost": 50}, "color": 1, "shape": "AAAAAAAAAAAAAAAAAABINqvw5jUAAEg2gDQtNgAAyDU="},
+    {"gif": "https://i.imgur.com/wY4L71V.gif", "categories": ["GI"], "metrics": {"area": 838, "cycles": 391, "cost": 50}, "color": 1, "shape": "AAAAAAAAAAAAAAAAAABINqvw5jUAAEg2gDQtNgAAyDU="},
     {"gif": "https://files.mors.technology/IGNITION_CORD/50g-409c-759a-409i-T-d75e3e26.mp4", "categories": ["GA"], "metrics": {"area": 759, "cycles": 409, "cost": 50}, "color": 2, "shape": "A/QjP/oekT+r8OY1AABINgAAAAAAAEg2AAAAANvbrD8="},
     {"gif": "https://files.mors.technology/IGNITION_CORD/55g-120c-391a-177i-8a57f2d3.mp4", "categories": [], "metrics": {"area": 391, "cycles": 120, "cost": 55}, "color": 1, "shape": "KSKzP3HYTj+YGzU/rRaRP5cZeEHEwcZBIguAQfUOxkFNH7FA74VMQA=="},
     {"gif": "https://files.mors.technology/IGNITION_CORD/55g-175c-248a-189i-54675a89.mp4", "categories": [], "metrics": {"area": 248, "cycles": 175, "cost": 55}, "color": 2, "shape": "lxl4QcTBxkGYGzU/rRaRP12hJz9CXpE/rO5rQWCZzEE="},
