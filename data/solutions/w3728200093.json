@@ -11,15 +11,15 @@
   ],
   "include_overlap": false,
   "solutions": [
-    {"gif": "https://files.mors.technology/ALCHEMIST_S_CLAY/80g-523c-76a-821i-T-5ea7e7e6.mp4", "categories": ["GC_P", "TG_P"], "metrics": {"area": 76, "cycles": 523, "cost": 80}, "color": 2, "shape": "lWIgQbBigkG2uolByOaOQYUjZ0EL2wdBxW5gQYeTAUGANC02AADINavwZjYAAEg3htq6QJTVXEE="},
-    {"gif": "https://solution.media.missing", "categories": [], "metrics": {"area": 72, "cycles": 866, "cost": 80}, "color": 1, "shape": "q/BmNgAASDer8OY1MbmyQaZmHECXmblBSQOKQADtnUGG2rpAlNVcQQ=="},
+    {"gif": "https://i.postimg.cc/RFNHLqXf/882-Alchemist-s-Clay-B-GC-NL-80G-479C-815I-14P.gif", "categories": ["GC_P", "TG_P"], "metrics": {"area": 76, "cycles": 479, "cost": 80}, "color": 2, "shape": "UwwNQaE2iEFr7bRBM6WsQaMelkF6eDBBx4KQQeTdJkGANC02AADINavwZjYAAEg36j+0QJKuaUE="},
+    {"gif": "https://solution.media.missing", "categories": [], "metrics": {"area": 72, "cycles": 866, "cost": 80}, "color": 1, "shape": "q/BmNgAASDer8OY1MbmyQaZmHECXmblBSQOKQADtnUHqP7RAkq5pQQ=="},
     {"gif": "https://solution.media.missing", "categories": [], "metrics": {"area": 72, "cycles": 1228, "cost": 80}, "color": 0, "shape": "AAAAAAAAAAAAAAAAMbmyQavw5jUxubJBq/BmNgAASDeANC02AADINQ=="},
-    {"gif": "https://solution.media.missing", "categories": [], "metrics": {"area": 88, "cycles": 358, "cost": 90}, "color": 0, "shape": "1IITQsJUqkHFbmBBh5MBQYUjZ0EL2wdBnzcOQloup0E="},
-    {"gif": "https://solution.media.missing", "categories": [], "metrics": {"area": 78, "cycles": 363, "cost": 90}, "color": 1, "shape": "/QY9QigwGkJHrT1CyfwXQr9qPUKUUxRCahU2QqA080GfNw5CWi6nQYUjZ0EL2wdBtrqJQcjmjkE="},
-    {"gif": "https://solution.media.missing", "categories": [], "metrics": {"area": 71, "cycles": 560, "cost": 90}, "color": 3, "shape": "htq6QJTVXEFJA4pAAO2dQZViIEGwYoJB"},
+    {"gif": "https://solution.media.missing", "categories": [], "metrics": {"area": 88, "cycles": 358, "cost": 90}, "color": 0, "shape": "1IITQsJUqkHHgpBB5N0mQaMelkF6eDBBnzcOQloup0E="},
+    {"gif": "https://solution.media.missing", "categories": [], "metrics": {"area": 78, "cycles": 363, "cost": 90}, "color": 1, "shape": "/QY9QigwGkJHrT1CyfwXQr9qPUKUUxRCahU2QqA080GfNw5CWi6nQaMelkF6eDBBa+20QTOlrEE="},
+    {"gif": "https://solution.media.missing", "categories": [], "metrics": {"area": 71, "cycles": 560, "cost": 90}, "color": 3, "shape": "6j+0QJKuaUFJA4pAAO2dQVMMDUGhNohB"},
     {"gif": "https://solution.media.missing", "categories": [], "metrics": {"area": 70, "cycles": 870, "cost": 90}, "color": 2, "shape": "AAAAADG5skEAAAAAPcjdQbaXEkCZSMBBpmYcQJeZuUGr8OY1MbmyQQ=="},
     {"gif": "https://solution.media.missing", "categories": [], "metrics": {"area": 83, "cycles": 315, "cost": 100}, "color": 2, "shape": "cQQ4QiR81EHUghNCwlSqQZ83DkJaLqdBahU2QqA080E="},
-    {"gif": "https://solution.media.missing", "categories": [], "metrics": {"area": 69, "cycles": 446, "cost": 100}, "color": 0, "shape": "tpcSQJlIwEFBh0FCi5NoQmqZR0JRhjVC/QY9QigwGkK2uolByOaOQZViIEGwYoJBSQOKQADtnUGmZhxAl5m5QQ=="},
+    {"gif": "https://solution.media.missing", "categories": [], "metrics": {"area": 69, "cycles": 446, "cost": 100}, "color": 0, "shape": "tpcSQJlIwEFBh0FCi5NoQmqZR0JRhjVC/QY9QigwGkJr7bRBM6WsQVMMDUGhNohBSQOKQADtnUGmZhxAl5m5QQ=="},
     {"gif": "https://solution.media.missing", "categories": [], "metrics": {"area": 67, "cycles": 498, "cost": 110}, "color": 3, "shape": "AAAAAAAAyEJhhENCII+PQkGHQUKLk2hCtpcSQJlIwEEAAAAAPcjdQQ=="},
     {"gif": "https://solution.media.missing", "categories": [], "metrics": {"area": 86, "cycles": 118, "cost": 170}, "color": 0, "shape": "M8eJQqwXH0JxBDhCJHzUQWoVNkKgNPNBv2o9QpRTFEJ2AoNCYu0qQg=="},
     {"gif": "https://files.mors.technology/ALCHEMIST_S_CLAY/180g-117c-84a-61i-3b8172be.mp4", "categories": [], "metrics": {"area": 84, "cycles": 117, "cost": 180}, "color": 3, "shape": "dgKDQmLtKkK/aj1ClFMUQketPULJ/BdCn8qCQpC6L0I="},
@@ -30,6 +30,6 @@
     {"gif": "https://solution.media.missing", "categories": [], "metrics": {"area": 82, "cycles": 68, "cost": 265}, "color": 0, "shape": "qQGsQrGdRkKXbKVC8AM/QsLToEJpyTtCQ3KFQh+TNkLoooNC1lA7QjmZhUKDvT5CgIeiQrEiUUK4IqpCV4tLQoglq0J9YEpC"},
     {"gif": "https://solution.media.missing", "categories": [], "metrics": {"area": 78, "cycles": 80, "cost": 290}, "color": 2, "shape": "UXWiQstoVEKAh6JCsSJRQjmZhUKDvT5CDHmFQvzgdUI="},
     {"gif": "https://solution.media.missing", "categories": [], "metrics": {"area": 81, "cycles": 69, "cost": 345}, "color": 1, "shape": "UXWiQstoVEK4IqpCV4tLQoCHokKxIlFC"},
-    {"gif": "https://files.mors.technology/ALCHEMIST_S_CLAY/445g-64c-88a-120i-55e4336c.mp4", "categories": ["CG_P", "CI_P", "CX_P"], "metrics": {"area": 88, "cycles": 64, "cost": 445}, "color": 1, "shape": "qQGsQrGdRkKIJatCfWBKQoA0rUIAAEhC"}
+    {"gif": "https://i.postimg.cc/g2H8YCx3/882-Alchemist-s-Clay-B-CC-445G-64C-61I-23P.gif", "categories": ["CG_P", "CI_P", "CX_P", "RI_P"], "metrics": {"area": 88, "cycles": 64, "cost": 445}, "color": 1, "shape": "qQGsQrGdRkKIJatCfWBKQoA0rUIAAEhC"}
   ]
 }
