@@ -11,9 +11,10 @@
   ],
   "include_overlap": false,
   "solutions": [
-    {"gif": "https://files.mors.technology/STAMINA_POTION/60g-193c-28a-193i-e7ffd932.mp4", "categories": [], "metrics": {"area": 28, "cycles": 193, "cost": 60}, "color": 2, "shape": "gDQtNgAAyDXL2OhAKRD4QVaGZ0G/qwVB"},
-    {"gif": "https://files.mors.technology/STAMINA_POTION/60g-327c-23a-55i-0ebfa230.mp4", "categories": ["GA"], "metrics": {"area": 23, "cycles": 327, "cost": 60}, "color": 1, "shape": "F9KgP47VD0J2EulAowz7QcvY6EApEPhBgDQtNgAAyDUAAAAAAAAAAAAAAACOEv9B"},
-    {"gif": "https://files.mors.technology/STAMINA_POTION/70g-95c-26a-27i-T-ddc8076d.mp4", "categories": ["TG"], "metrics": {"area": 26, "cycles": 95, "cost": 70}, "color": 0, "shape": "PycVQjc6rEFWhmdBv6sFQcvY6EApEPhBdhLpQKMM+0HcdHRB5qeDQrpuuUGlj4xCsg4dQkmgRkIrZTBCB6clQq4nKEI4ZvBB"},
+    {"gif": "https://files.mors.technology/STAMINA_POTION/60g-184c-34a-31i-5b9ee00d.mp4", "categories": ["GC", "FGR"], "metrics": {"area": 34, "cycles": 184, "cost": 60}, "color": 2, "shape": "jrN6QRW+EEEAAAAAAAAAAAAAAAAAAEg2q/BmNgAAyDacYltBCOYrQQ=="},
+    {"gif": "https://files.mors.technology/STAMINA_POTION/60g-193c-28a-193i-e7ffd932.mp4", "categories": [], "metrics": {"area": 28, "cycles": 193, "cost": 60}, "color": 3, "shape": "q/BmNgAAyDbL2OhAKRD4QZxiW0EI5itB"},
+    {"gif": "https://files.mors.technology/STAMINA_POTION/60g-327c-23a-55i-0ebfa230.mp4", "categories": ["GA"], "metrics": {"area": 23, "cycles": 327, "cost": 60}, "color": 1, "shape": "F9KgP47VD0J2EulAowz7QcvY6EApEPhBq/BmNgAAyDYAAAAAAABINgAAAACOEv9B"},
+    {"gif": "https://files.mors.technology/STAMINA_POTION/70g-95c-26a-27i-T-ddc8076d.mp4", "categories": ["TG"], "metrics": {"area": 26, "cycles": 95, "cost": 70}, "color": 0, "shape": "PycVQjc6rEGOs3pBFb4QQZxiW0EI5itBy9joQCkQ+EF2EulAowz7Qdx0dEHmp4NCum65QaWPjEKyDh1CSaBGQitlMEIHpyVCricoQjhm8EE="},
     {"gif": "https://files.mors.technology/STAMINA_POTION/70g-285c-19a-48i-T-2dafc7e8.mp4", "categories": [], "metrics": {"area": 19, "cycles": 285, "cost": 70}, "color": 2, "shape": "3HR0Qeang0J2EulAowz7QRfSoD+O1Q9CxS5FQBNbsEJsmclAoNGrQg=="},
     {"gif": "https://files.mors.technology/STAMINA_POTION/70g-489c-18a-489i-T-5fc598bf.mp4", "categories": [], "metrics": {"area": 18, "cycles": 489, "cost": 70}, "color": 3, "shape": "gDQtNgAAyELFLkVAE1uwQhfSoD+O1Q9CAAAAAI4S/0EAAAAAAADIQg=="},
     {"gif": "https://i.imgur.com/hdYWx8V.mp4", "categories": ["SUM"], "metrics": {"area": 41, "cycles": 43, "cost": 90}, "color": 2, "shape": "MDadQkyINUI/JxVCNzqsQa4nKEI4ZvBBeqV3QnIFMUIkrphCAXM+QoDWm0LQsztC"},
