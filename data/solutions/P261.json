@@ -11,9 +11,10 @@
   ],
   "include_overlap": false,
   "solutions": [
-    {"gif": "https://files.mors.technology/PROSPECTOR_S_SOLVENT/70g-483c-31a-81i-6c4ddd23.mp4", "categories": ["GC", "GI", "GX", "FGR"], "metrics": {"area": 31, "cycles": 483, "cost": 70}, "color": 1, "shape": "Zx+LQB+lIEAAAAAAAAAAAAAAAAAAAEg2QeDEPyUYb0EsA69AVvHAQQ=="},
-    {"gif": "https://files.mors.technology/PROSPECTOR_S_SOLVENT/70g-891c-20a-149i-d5e5071b.mp4", "categories": ["GA"], "metrics": {"area": 20, "cycles": 891, "cost": 70}, "color": 0, "shape": "AAAAAAAASDYAAAAA6qMVQkHgxD8lGG9B"},
-    {"gif": "https://files.mors.technology/PROSPECTOR_S_SOLVENT/80g-324c-35a-90i-T-6b2560ed.mp4", "categories": ["TG"], "metrics": {"area": 35, "cycles": 324, "cost": 80}, "color": 0, "shape": "aclgQdzHAUFnH4tAH6UgQCwDr0BW8cBBCJ7bQBUe8kFnlARBcA71QRHZKkGBHrpBRkZZQbFEQkE="},
+    {"gif": "https://files.mors.technology/PROSPECTOR_S_SOLVENT/70g-431c-44a-72i-cbfbbf02.mp4", "categories": ["GC", "GI", "FGR"], "metrics": {"area": 44, "cycles": 431, "cost": 70}, "color": 2, "shape": "Ys/JQL0HaUAAAAAAAAAAAAAAAAAAAEg2CN6SQKSH5UA="},
+    {"gif": "https://files.mors.technology/PROSPECTOR_S_SOLVENT/70g-483c-31a-81i-6c4ddd23.mp4", "categories": ["GX"], "metrics": {"area": 31, "cycles": 483, "cost": 70}, "color": 1, "shape": "CN6SQKSH5UCr8GY2AADINkHgxD8lGG9BLAOvQFbxwEE="},
+    {"gif": "https://files.mors.technology/PROSPECTOR_S_SOLVENT/70g-891c-20a-149i-d5e5071b.mp4", "categories": ["GA"], "metrics": {"area": 20, "cycles": 891, "cost": 70}, "color": 0, "shape": "AAAAAAAASDYAAAAA6qMVQkHgxD8lGG9Bq/BmNgAAyDY="},
+    {"gif": "https://files.mors.technology/PROSPECTOR_S_SOLVENT/80g-324c-35a-90i-T-6b2560ed.mp4", "categories": ["TG"], "metrics": {"area": 35, "cycles": 324, "cost": 80}, "color": 0, "shape": "aclgQdzHAUFiz8lAvQdpQAjekkCkh+VALAOvQFbxwEEInttAFR7yQWeUBEFwDvVBEdkqQYEeukFGRllBsURCQQ=="},
     {"gif": "https://files.mors.technology/PROSPECTOR_S_SOLVENT/80g-604c-17a-101i-T-38b95c70.mp4", "categories": ["AG"], "metrics": {"area": 17, "cycles": 604, "cost": 80}, "color": 2, "shape": "gDQtNgAAyEIInttAFR7yQSwDr0BW8cBBQeDEPyUYb0EAAAAA6qMVQgAAAAAAAMhC"},
     {"gif": "https://files.mors.technology/PROSPECTOR_S_SOLVENT/120g-325c-17a-90i-T-a097e0f7.mp4", "categories": ["AC", "AX"], "metrics": {"area": 17, "cycles": 325, "cost": 120}, "color": 1, "shape": "gDQtNgAAyEIVXnRBQ122Qq14CEFbaQBCZ5QEQXAO9UEInttAFR7yQQ=="},
     {"gif": "https://files.mors.technology/PROSPECTOR_S_SOLVENT/130g-107c-37a-311i-e6ef15b0.mp4", "categories": [], "metrics": {"area": 37, "cycles": 107, "cost": 130}, "color": 2, "shape": "zzBZQkjK+kFpyWBB3McBQUZGWUGxREJB+2zVQbfTvkE="},

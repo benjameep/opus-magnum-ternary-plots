@@ -11,9 +11,10 @@
   ],
   "include_overlap": false,
   "solutions": [
-    {"gif": "https://files.mors.technology/SEAL_SOLVENT/70g-233c-24a-39i-30ed95c1.mp4", "categories": ["GC", "GX", "FGR"], "metrics": {"area": 24, "cycles": 233, "cost": 70}, "color": 0, "shape": "cleWQXmZLUEAAAAAAAAAAAAAAAAAAEg2WO5QQdf2J0LC2FxBHvssQgP9kkEwehNCDBrAQVPVqEHHvrBBNIl8QQ=="},
-    {"gif": "https://files.mors.technology/Seal-Solvent-70g-387c-16a-65i-4h-4w-65r-e3e816.gif", "categories": ["GA"], "metrics": {"area": 16, "cycles": 387, "cost": 70}, "color": 1, "shape": "AAAAAAAASDYAAAAA5DheQljuUEHX9idC"},
-    {"gif": "https://files.mors.technology/SEAL_SOLVENT/80g-157c-41a-40i-T-114e8f47.mp4", "categories": ["TG"], "metrics": {"area": 41, "cycles": 157, "cost": 80}, "color": 1, "shape": "KiUCQllHlkFyV5ZBeZktQce+sEE0iXxBUPzXQTRNmkE="},
+    {"gif": "https://files.mors.technology/SEAL_SOLVENT/70g-227c-43a-38i-ac26c9fe.mp4", "categories": ["GC", "FGR"], "metrics": {"area": 43, "cycles": 227, "cost": 70}, "color": 2, "shape": "VD+gQakJOUEAAAAAAAAAAAAAAAAAAEg2q/BmNgAAyDb/yJ1BTtpDQQ=="},
+    {"gif": "https://files.mors.technology/SEAL_SOLVENT/70g-233c-24a-39i-30ed95c1.mp4", "categories": ["GX"], "metrics": {"area": 24, "cycles": 233, "cost": 70}, "color": 0, "shape": "/8idQU7aQ0Gr8GY2AADINljuUEHX9idCwthcQR77LEID/ZJBMHoTQgwawEFT1ahBx76wQTSJfEE="},
+    {"gif": "https://files.mors.technology/Seal-Solvent-70g-387c-16a-65i-4h-4w-65r-e3e816.gif", "categories": ["GA"], "metrics": {"area": 16, "cycles": 387, "cost": 70}, "color": 1, "shape": "AAAAAAAASDYAAAAA5DheQljuUEHX9idCq/BmNgAAyDY="},
+    {"gif": "https://files.mors.technology/SEAL_SOLVENT/80g-157c-41a-40i-T-114e8f47.mp4", "categories": ["TG"], "metrics": {"area": 41, "cycles": 157, "cost": 80}, "color": 1, "shape": "KiUCQllHlkFUP6BBqQk5Qf/InUFO2kNBx76wQTSJfEFQ/NdBNE2aQQ=="},
     {"gif": "https://files.mors.technology/SEAL_SOLVENT/80g-166c-32a-42i-T-0e549ea0.mp4", "categories": [], "metrics": {"area": 32, "cycles": 166, "cost": 80}, "color": 2, "shape": "x76wQTSJfEEMGsBBU9WoQVD810E0TZpB"},
     {"gif": "https://files.mors.technology/Seal-Solvent-80g-355c-14a-60i-5h-3.5w-60r-T-2ca28d.gif", "categories": ["AG", "AC", "AX", "AI"], "metrics": {"area": 14, "cycles": 355, "cost": 80}, "color": 2, "shape": "wthcQR77LEJY7lBB1/YnQgAAAADkOF5CAAAAAAAAyEIHmINAY0DDQiuIBUGEfKdCR80/QcJ6g0I="},
     {"gif": "https://files.mors.technology/SEAL_SOLVENT/100g-87c-23a-165i-T-41f239cb.mp4", "categories": [], "metrics": {"area": 23, "cycles": 87, "cost": 100}, "color": 3, "shape": "yeNqQhqdB0IqJQJCWUeWQVD810E0TZpBDBrAQVPVqEED/ZJBMHoTQgy5T0JDTy1C"},
