@@ -3,7 +3,7 @@
   "name": "Leavening Agent",
   "collection": "Journal CVIII",
   "group": "CVIII Issue VII",
-  "num_colors": 3,
+  "num_colors": 4,
   "metrics": [
     "area",
     "cycles",
@@ -16,15 +16,16 @@
     {"gif": "https://files.mors.technology/LEAVENING_AGENT/70g-1552c-31a-261i-aff0b438.mp4", "categories": ["GA"], "metrics": {"area": 31, "cycles": 1552, "cost": 70}, "color": 2, "shape": "AAAAAAAASDYAAAAA6U0/QlmiB0Baw+lBq/BmNgAAFjg="},
     {"gif": "https://files.mors.technology/LEAVENING_AGENT/80g-1245c-29a-210i-8d5f51b9.mp4", "categories": ["AG", "AC", "AX", "AI"], "metrics": {"area": 29, "cycles": 1245, "cost": 80}, "color": 1, "shape": "ivo1QRbPlkJZogdAWsPpQQAAAADpTT9CAAAAAAAAyEK6itJAGGfAQg=="},
     {"gif": "https://files.mors.technology/LEAVENING_AGENT/90g-389c-73a-165i-T-c9c10731.mp4", "categories": ["TG"], "metrics": {"area": 73, "cycles": 389, "cost": 90}, "color": 2, "shape": "LKf5QCIjkEBfoJFBvOTQQazHAkL+ApdB"},
-    {"gif": "https://files.mors.technology/LEAVENING_AGENT/170g-135c-46a-578i-T-77a8049f.mp4", "categories": ["SUM"], "metrics": {"area": 46, "cycles": 135, "cost": 170}, "color": 0, "shape": "o/hIQfIGkkIhZzNC+zWUQn6AXULSDohCtASVQvIlRkI4B5VCNDhBQlWQiEK3sB1CrMcCQv4Cl0FfoJFBvOTQQQ=="},
+    {"gif": "https://files.mors.technology/LEAVENING_AGENT/170g-135c-46a-578i-T-77a8049f.mp4", "categories": ["SUM"], "metrics": {"area": 46, "cycles": 135, "cost": 170}, "color": 0, "shape": "o/hIQfIGkkIhZzNC+zWUQljoPkLF45BCFpCLQu1sU0LaBpVCrPJBQjgHlUI0OEFCVZCIQrewHUKsxwJC/gKXQV+gkUG85NBB"},
     {"gif": "https://files.mors.technology/LEAVENING_AGENT/230g-104c-76a-108i-169962f7.mp4", "categories": [], "metrics": {"area": 76, "cycles": 104, "cost": 230}, "color": 1, "shape": "VZCIQrewHUI4B5VCNDhBQononEKhLjVC"},
     {"gif": "https://files.mors.technology/LEAVENING_AGENT/300g-223c-37a-162i-34a17f3a.mp4", "categories": ["BC", "BR"], "metrics": {"area": 37, "cycles": 223, "cost": 300}, "color": 2, "shape": "uorSQBhnwEIhZzNC+zWUQqP4SEHyBpJCv8Y6QRaDlUKK+jVBFs+WQg=="},
-    {"gif": "https://files.mors.technology/LEAVENING_AGENT/340g-82c-77a-106i-de46572d.mp4", "categories": [], "metrics": {"area": 77, "cycles": 82, "cost": 340}, "color": 2, "shape": "EmaeQjDnNkKJ6JxCoS41QjgHlUI0OEFCtASVQvIlRkLeRp1C+pdBQg=="},
-    {"gif": "https://files.mors.technology/LEAVENING_AGENT/440g-64c-91a-42i-T-061fc850.mp4", "categories": ["RG"], "metrics": {"area": 91, "cycles": 64, "cost": 440}, "color": 0, "shape": "EmaeQjDnNkLeRp1C+pdBQqlHqEIsMUNCnuCnQh/ZQUI="},
-    {"gif": "https://files.mors.technology/LEAVENING_AGENT/570g-58c-59a-138i-T-3b2733f5.mp4", "categories": ["RA", "FRA"], "metrics": {"area": 59, "cycles": 58, "cost": 570}, "color": 1, "shape": "tASVQvIlRkJ+gF1C0g6IQvslnkLSYllCOpCqQpQ0R0K6cqpCtDhGQqlHqEIsMUNC3kadQvqXQUI="},
-    {"gif": "https://files.mors.technology/LEAVENING_AGENT/620g-53c-160a-132i-7c314a38.mp4", "categories": [], "metrics": {"area": 160, "cycles": 53, "cost": 620}, "color": 2, "shape": "4surQphfRkKe4KdCH9lBQqlHqEIsMUNCunKqQrQ4RkI="},
-    {"gif": "https://files.mors.technology/LEAVENING_AGENT/620g-57c-60a-139i-T-4176e71e.mp4", "categories": [], "metrics": {"area": 60, "cycles": 57, "cost": 620}, "color": 2, "shape": "OpCqQpQ0R0L7JZ5C0mJZQo7IqkLZy0pCCqKqQgiLR0I="},
-    {"gif": "https://files.mors.technology/LEAVENING_AGENT/810g-50c-117a-280i-2732e1b6.mp4", "categories": ["CG"], "metrics": {"area": 117, "cycles": 50, "cost": 810}, "color": 0, "shape": "gDStQgAASELiy6tCmF9GQrpyqkK0OEZCOpCqQpQ0R0IKoqpCCItHQoA0rUIBAEhC"},
-    {"gif": "https://files.mors.technology/LEAVENING_AGENT/850g-50c-107a-312i-58ef2f2b.mp4", "categories": ["CA", "CX"], "metrics": {"area": 107, "cycles": 50, "cost": 850}, "color": 1, "shape": "jsiqQtnLSkKANK1CAQBIQgqiqkIIi0dC"}
+    {"gif": "https://files.mors.technology/LEAVENING_AGENT/340g-82c-77a-106i-de46572d.mp4", "categories": [], "metrics": {"area": 77, "cycles": 82, "cost": 340}, "color": 2, "shape": "EmaeQjDnNkKJ6JxCoS41QjgHlUI0OEFC2gaVQqzyQUK6mp1C4ng+Qg=="},
+    {"gif": "https://files.mors.technology/LEAVENING_AGENT/440g-64c-91a-42i-T-061fc850.mp4", "categories": ["RG"], "metrics": {"area": 91, "cycles": 64, "cost": 440}, "color": 0, "shape": "EmaeQjDnNkK6mp1C4ng+Qiznp0IE70FCnuCnQh/ZQUI="},
+    {"gif": "https://files.mors.technology/LEAVENING_AGENT/540g-58c-56a-131i-87266235.mp4", "categories": [], "metrics": {"area": 56, "cycles": 58, "cost": 540}, "color": 1, "shape": "2gaVQqzyQUIWkItC7WxTQgHBqkIc1UhC4c+qQiuTR0K1sapCzT9GQiznp0IE70FCupqdQuJ4PkI="},
+    {"gif": "https://files.mors.technology/LEAVENING_AGENT/550g-58c-55a-132i-T-73b9f3a0.mp4", "categories": ["RA", "FRA"], "metrics": {"area": 55, "cycles": 58, "cost": 550}, "color": 2, "shape": "WOg+QsXjkEL696lCs7xLQqa7qkLStElCAcGqQhzVSEIWkItC7WxTQg=="},
+    {"gif": "https://files.mors.technology/LEAVENING_AGENT/620g-53c-160a-132i-7c314a38.mp4", "categories": [], "metrics": {"area": 160, "cycles": 53, "cost": 620}, "color": 2, "shape": "4surQphfRkKe4KdCH9lBQiznp0IE70FCtbGqQs0/RkI="},
+    {"gif": "https://files.mors.technology/LEAVENING_AGENT/620g-57c-60a-139i-T-4176e71e.mp4", "categories": [], "metrics": {"area": 60, "cycles": 57, "cost": 620}, "color": 1, "shape": "pruqQtK0SUL696lCs7xLQo7IqkLZy0pC"},
+    {"gif": "https://files.mors.technology/LEAVENING_AGENT/810g-50c-117a-280i-2732e1b6.mp4", "categories": ["CG"], "metrics": {"area": 117, "cycles": 50, "cost": 810}, "color": 3, "shape": "gDStQgAASELiy6tCmF9GQrWxqkLNP0ZC4c+qQiuTR0KANK1CAQBIQg=="},
+    {"gif": "https://files.mors.technology/LEAVENING_AGENT/850g-50c-107a-312i-58ef2f2b.mp4", "categories": ["CA", "CX"], "metrics": {"area": 107, "cycles": 50, "cost": 850}, "color": 0, "shape": "jsiqQtnLSkKANK1CAQBIQuHPqkIrk0dCAcGqQhzVSEKmu6pC0rRJQg=="}
   ]
 }
